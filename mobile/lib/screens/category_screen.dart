@@ -158,7 +158,7 @@ class _CategoryScreenState extends State<CategoryScreen> {
                             width: 44,
                             height: 44,
                             decoration: BoxDecoration(
-                              color: AppTheme.primary.withValues(alpha: 0.1),
+                              color: AppTheme.primary.withOpacity(0.1),
                               borderRadius: BorderRadius.circular(12),
                             ),
                             child: Icon(_iconFor(cat.icon), color: AppTheme.primary),

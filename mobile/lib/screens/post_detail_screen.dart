@@ -121,7 +121,7 @@ class _PostDetailScreenState extends State<PostDetailScreen> {
                           Chip(
                             label: Text(post.category!.name),
                             visualDensity: VisualDensity.compact,
-                            backgroundColor: AppTheme.primary.withValues(alpha: 0.1),
+                            backgroundColor: AppTheme.primary.withOpacity(0.1),
                             side: BorderSide.none,
                             labelStyle: const TextStyle(color: AppTheme.primary, fontWeight: FontWeight.w700, fontSize: 12),
                           ),
