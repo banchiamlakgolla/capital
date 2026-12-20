@@ -12,6 +12,7 @@ backend/uploads/*
 
 # Build artifacts
 mobile/build/
+mobile/android/build/
 admin/dist/
 
 # OS / editor
