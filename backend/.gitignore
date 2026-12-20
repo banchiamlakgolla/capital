@@ -1,0 +1,13 @@
+# Environment — never commit real secrets
+.env
+
+# Dependencies
+node_modules/
+
+# Uploaded media (local dev only)
+uploads/*
+!uploads/.gitkeep
+
+# Logs
+*.log
+npm-debug.log*
