@@ -1,0 +1,47 @@
+services:
+  - type: web
+    name: capital-backend
+    runtime: node
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/v1/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 4000
+      - key: API_PREFIX
+        value: /api/v1
+      - key: DB_SSL
+        value: true
+      - key: JWT_EXPIRES_IN
+        value: 12h
+      - key: UPLOAD_DIR
+        value: ./uploads
+      - key: MAX_UPLOAD_MB
+        value: 10
+      - key: STORAGE_DRIVER
+        value: local
+      - key: DATABASE_URL
+        fromDatabase:
+          name: capital-db
+          property: connectionString
+      - key: PUBLIC_BASE_URL
+        sync: false        # set manually in Render dashboard after deploy
+      - key: CORS_ORIGINS
+        sync: false        # set manually — your admin dashboard URL
+      - key: JWT_SECRET
+        generateValue: true
+      - key: SEED_OWNER_EMAIL
+        sync: false
+      - key: SEED_OWNER_USERNAME
+        sync: false
+      - key: SEED_OWNER_PASSWORD
+        sync: false
+
+databases:
+  - name: capital-db
+    databaseName: capital_db
+    user: capital
+    plan: free

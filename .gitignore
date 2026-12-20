@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Environment files — never commit real secrets
+backend/.env
+mobile/env/prod.env
+
+# Uploaded media files (local dev only)
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Build artifacts
+mobile/build/
+admin/dist/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
