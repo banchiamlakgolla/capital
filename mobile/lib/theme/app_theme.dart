@@ -31,7 +31,7 @@ class AppTheme {
         scrolledUnderElevation: 0.5,
         centerTitle: false,
       ),
-      cardTheme: CardTheme(
+      cardTheme: CardThemeData(
         color: surface,
         elevation: 0,
         margin: EdgeInsets.zero,
